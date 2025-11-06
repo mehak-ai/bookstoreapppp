@@ -1,0 +1,9 @@
+main{
+  min-height: 80vh;
+}
+
+body {
+  /* Preventing text size adjustments */
+  -webkit-text-size-adjust: 100%; /* WebKit-based browsers */
+  text-size-adjust: 100%; /* Modern browsers */
+}
